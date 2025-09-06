@@ -1,0 +1,1 @@
+INDEX VERSION 1.131+C:\Users\anton\Desktop\corso-poo-2020-2021\src\poo\.metadata\.plugins\org.eclipse.jdt.core
